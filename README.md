@@ -1,9 +1,14 @@
 # BB WS
 
-- Rebranding ID: 67402152b47fd808f9e7beab
-- User ID: 66ed3f707a4053458581b1b1
-- App name: BB WS
-- Product name: Button Sender
+BB WS by BigBizz Apps.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/1213af14-1f80-438d-bcc0-2344f7576599.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/1213af14-1f80-438d-bcc0-2344f7576599.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/blive-business-apps/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **BB WS** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/blive-business-apps/releases/latest) and reinstall.
